@@ -1,5 +1,7 @@
 # BrickVault
 
+**Live app:** https://viljolehmus-cyber.github.io/brickvault/
+
 BrickVault is a web app for LEGO® collectors. It can:
 
 - **Identify sets from instruction booklets.** Photograph a booklet cover and BrickVault reads the set number on your device with OCR, then looks the set up on Rebrickable.
